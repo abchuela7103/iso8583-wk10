@@ -70,7 +70,7 @@ python3 public/test_gateway.py --gateway-cmd './gateway {listen} {authorizer}'
 
 ### Test Results
 All 5 public tests passed (`OK` in 1.454s).
-![alt text]({3DB4B12E-88F2-41D1-A32D-E37754202B7F}.png)
+![alt text]({20E2B16E-C59A-485B-91C2-ADEBB9BFC48F}.png)
 
 ## Structure
 ```text
